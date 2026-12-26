@@ -1,0 +1,19 @@
+OPTIONAL: AUFNAHMEN MIT ELEVENLABS NEU ERZEUGEN (Windows)
+=========================================================
+Nur nötig, wenn dir die mitgelieferten Stimmen nicht gefallen. Verbraucht Guthaben auf deinem Konto.
+Diesen Ordner NICHT auf GitHub hochladen.
+
+1. Python von python.org installieren, dabei "Add python.exe to PATH" anhaken.
+2. In diesem Ordner die Eingabeaufforderung öffnen und eingeben:
+      python -m pip install numpy scipy imageio-ffmpeg
+3. Deine Stimmen anzeigen lassen (kostenlos):
+      python erzeugen.py --stimmen
+4. In sprecher.json für alle vier Sprecher eine voice_id eintragen und speichern.
+5. Aufnahmen erzeugen (Pfad anpassen):
+      python erzeugen.py "C:\Pfad\zur\Webapp"
+   Das Skript nennt die Zeichenzahl und startet erst, wenn du JA eingibst.
+   Zum günstigen Testen zuerst nur einen Beitrag:  --nur 01
+6. Den Ordner audio der Web-App neu auf GitHub hochladen.
+
+Der API-Schlüssel wird unsichtbar abgefragt und nirgends gespeichert.
+Spoilerfrei bleiben: data.js, den Ordner roh und audio_08 nicht öffnen.

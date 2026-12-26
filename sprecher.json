@@ -1,0 +1,7 @@
+{
+  "modell": "eleven_multilingual_v2",
+  "Lokalradio":    {"voice_id": "", "stability": 0.42, "similarity_boost": 0.75, "style": 0.35, "speed": 1.0},
+  "Bürgermeister": {"voice_id": "", "stability": 0.40, "similarity_boost": 0.75, "style": 0.40, "speed": 0.95},
+  "Ermittlerin":   {"voice_id": "", "stability": 0.55, "similarity_boost": 0.80, "style": 0.15, "speed": 0.97},
+  "Festhelfer":    {"voice_id": "", "stability": 0.32, "similarity_boost": 0.75, "style": 0.45, "speed": 0.95}
+}
